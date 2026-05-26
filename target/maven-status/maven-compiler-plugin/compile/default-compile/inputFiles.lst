@@ -1,0 +1,11 @@
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/src/main/java/calculadora/BrokerServer.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/src/main/java/calculadora/ClienteCalculadora.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/src/main/java/calculadora/ServidorMultiplica.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/src/main/java/calculadora/ServidorResta.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/src/main/java/calculadora/ServidorSuma.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/target/generated-sources/protobuf/grpc-java/calculadora/grpc/ServicioCalculadoraGrpc.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/target/generated-sources/protobuf/java/calculadora/grpc/CalculadoraProto.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/target/generated-sources/protobuf/java/calculadora/grpc/RespuestaMath.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/target/generated-sources/protobuf/java/calculadora/grpc/RespuestaMathOrBuilder.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/target/generated-sources/protobuf/java/calculadora/grpc/SolicitudMath.java
+/home/jorgeluis/Documentos/UNSA/SistemasDistribuidos/BROKER/grpc-calculadora/java-broker/target/generated-sources/protobuf/java/calculadora/grpc/SolicitudMathOrBuilder.java
